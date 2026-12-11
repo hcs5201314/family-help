@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>小帮手 · 妈妈操作卡</title>
+<style>
+  @page { size: A4; margin: 13mm 14mm; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; color: #101828; background: #fff;
+    font-family: "Microsoft YaHei UI", "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", sans-serif;
+    -webkit-print-color-adjust: exact; print-color-adjust: exact;
+  }
+  header { display: flex; align-items: center; gap: 14px; border-bottom: 3px solid #2563eb; padding-bottom: 10px; margin-bottom: 14px; }
+  header img { width: 54px; height: 54px; border-radius: 12px; }
+  h1 { font-size: 23px; margin: 0; letter-spacing: .5px; }
+  .sub { font-size: 13px; color: #475467; margin-top: 3px; }
+  .lead { font-size: 14.5px; line-height: 1.65; background: #eff6ff; border-left: 4px solid #2563eb; padding: 9px 12px; border-radius: 0 8px 8px 0; margin: 0 0 14px; }
+  .step { display: flex; gap: 14px; border: 1.5px solid #d0d5dd; border-radius: 14px; padding: 12px 14px; margin-bottom: 11px; page-break-inside: avoid; }
+  .num { flex: 0 0 34px; height: 34px; border-radius: 50%; background: #2563eb; color: #fff; font-size: 18px; font-weight: 700; display: flex; align-items: center; justify-content: center; }
+  .body { flex: 1 1 auto; }
+  .body h2 { font-size: 17.5px; margin: 3px 0 5px; }
+  .body p, .body li { font-size: 14px; line-height: 1.62; margin: 3px 0; }
+  .body ol { margin: 4px 0 0; padding-left: 19px; }
+  .fig { flex: 0 0 176px; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+  .fig .cap { font-size: 11px; color: #667085; margin-top: 4px; }
+  .tip { font-size: 12.5px; color: #b54708; background: #fffaeb; border: 1px dashed #f79009; border-radius: 8px; padding: 5px 9px; margin-top: 7px; }
+  .page2 { page-break-before: always; }
+  h3 { font-size: 17px; margin: 16px 0 8px; }
+  table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  th, td { border: 1px solid #d0d5dd; padding: 7px 9px; text-align: left; vertical-align: top; line-height: 1.5; }
+  th { background: #f2f4f7; font-weight: 700; }
+  .safe { display: flex; gap: 10px; font-size: 13.5px; line-height: 1.65; background: #ecfdf3; border: 1.5px solid #6ce9a6; border-radius: 12px; padding: 11px 14px; margin-top: 14px; }
+  .safe b { color: #027a48; }
+  footer { margin-top: 16px; padding-top: 8px; border-top: 1px solid #e4e7ec; font-size: 11.5px; color: #667085; display: flex; justify-content: space-between; }
+  .code { font-family: Consolas, "Courier New", monospace; background: #f2f4f7; border-radius: 4px; padding: 1px 5px; }
+  .flow { display: flex; align-items: stretch; gap: 6px; margin-bottom: 4px; }
+  .fnode { flex: 1 1 0; border: 1.5px solid #b2ddff; background: #eff8ff; border-radius: 10px; padding: 8px 9px; font-size: 12.5px; line-height: 1.5; text-align: center; }
+  .fnode span { color: #475467; font-size: 11.5px; }
+  .farrow { display: flex; align-items: center; color: #2563eb; font-size: 17px; font-weight: 700; }
+  .check { display: flex; flex-direction: column; gap: 7px; font-size: 13.5px; line-height: 1.5; border: 1.5px dashed #98a2b3; border-radius: 12px; padding: 11px 14px; }
+  .check b { color: #101828; }
+</style>
+</head>
+<body>
+
+<header>
+  <img src="../android/res/drawable/icon.png" alt="">
+  <div>
+    <h1>小帮手 · 妈妈操作卡</h1>
+    <div class="sub">家庭远程协助 v1.0.0 &nbsp;|&nbsp; 装一次，每次用 3 步</div>
+  </div>
+</header>
+
+<p class="lead">
+  <b>第一次</b>要做第 1、2 步（只要做一次，以后不用再弄）。<br>
+  <b>以后每次</b>只要做第 3、4 步（在 App 的"3 开始共享"那一段里），然后把这 6 个数字告诉我。
+</p>
+
+<div class="step">
+  <div class="num">1</div>
+  <div class="body">
+    <h2>允许"小帮手"帮您点屏幕</h2>
+    <ol>
+      <li>打开 <b>小帮手</b>，最上面那行字如果是红色的，点右边的 <b>去开启无障碍</b>。</li>
+      <li>进到设置页，找到 <b>小帮手</b>，把右边的开关 <b>打开</b>。</li>
+      <li>弹框问"是否允许"，点 <b>允许</b>。</li>
+      <li>返回小帮手，最上面变成绿色的 <b>✓ 无障碍已开启</b>，就好了。</li>
+    </ol>
+  </div>
+  <div class="fig">
+    <svg width="168" height="96" viewBox="0 0 168 96" xmlns="http://www.w3.org/2000/svg">
+      <rect x="1" y="1" width="166" height="94" rx="10" fill="#fff" stroke="#d0d5dd"/>
+      <rect x="10" y="12" width="148" height="34" rx="8" fill="#f9fafb" stroke="#e4e7ec"/>
+      <rect x="18" y="20" width="18" height="18" rx="5" fill="#2563eb"/>
+      <text x="45" y="34" font-size="13" fill="#101828">小帮手</text>
+      <rect x="118" y="22" width="34" height="16" rx="8" fill="#12b76a"/>
+      <circle cx="144" cy="30" r="6.5" fill="#fff"/>
+      <text x="10" y="66" font-size="11" fill="#027a48">✓ 无障碍已开启</text>
+      <text x="10" y="84" font-size="10" fill="#667085">设置 → 无障碍 → 已下载的服务</text>
+    </svg>
+    <div class="cap">开关打到右边 = 打开</div>
+  </div>
+</div>
+
+<div class="step">
+  <div class="num">2</div>
+  <div class="body">
+    <h2>填上我的地址（只填一次）</h2>
+    <ol>
+      <li>往下滑到 <b>2 填服务器地址</b>，点那个写着 <b>ws://192.168.1.5:8787</b> 的输入框。</li>
+      <li>把我发给您的那一行字填进去（微信里长按复制，再长按粘贴最快）。</li>
+      <li>填完就行，<b>不用点保存</b>——点下面的"开始共享屏幕"时会自动记住。</li>
+    </ol>
+    <div class="tip">这一行字里有 4 个点 <b>.</b> 和 1 个冒号 <b>:</b>，要一个不少。</div>
+  </div>
+  <div class="fig">
+    <svg width="168" height="96" viewBox="0 0 168 96" xmlns="http://www.w3.org/2000/svg">
+      <rect x="1" y="1" width="166" height="94" rx="10" fill="#fff" stroke="#d0d5dd"/>
+      <text x="10" y="20" font-size="10" fill="#475467">服务器地址</text>
+      <rect x="10" y="26" width="148" height="28" rx="7" fill="#f9fafb" stroke="#98a2b3"/>
+      <text x="17" y="44" font-size="11.5" fill="#101828" font-family="Consolas,monospace">ws://192.168.31.9:8787</text>
+      
+      
+      <text x="10" y="76" font-size="10" fill="#667085">填完直接下一步</text>
+    </svg>
+    <div class="cap">地址由我提供，填完即可</div>
+  </div>
+</div>
+
+<div class="step">
+  <div class="num">3</div>
+  <div class="body">
+    <h2>点"开始共享屏幕"</h2>
+    <ol>
+      <li>滑到 <b>3 开始共享，把配对码告诉对方</b>，点那个大蓝按钮 <b>开始共享屏幕</b>。</li>
+      <li>手机弹出一句话"小帮手 将开始截取您的屏幕"，点 <b>立即开始</b>。</li>
+      <li>手机最上面会出现一条 <b>屏幕共享进行中</b>，不要关它。</li>
+    </ol>
+  </div>
+  <div class="fig">
+    <svg width="168" height="96" viewBox="0 0 168 96" xmlns="http://www.w3.org/2000/svg">
+      <rect x="1" y="1" width="166" height="94" rx="10" fill="#fff" stroke="#d0d5dd"/>
+      <rect x="12" y="14" width="144" height="30" rx="9" fill="#2563eb"/>
+      <text x="42" y="33" font-size="12.5" fill="#fff">开始共享屏幕</text>
+      <rect x="26" y="52" width="116" height="34" rx="8" fill="#f2f4f7" stroke="#98a2b3"/>
+      <text x="36" y="66" font-size="9.5" fill="#344054">将开始截取您的屏幕</text>
+      <text x="80" y="79" font-size="10.5" fill="#2563eb">立即开始</text>
+    </svg>
+    <div class="cap">系统弹窗点「立即开始」</div>
+  </div>
+</div>
+
+<div class="step">
+  <div class="num">4</div>
+  <div class="body">
+    <h2>把这 6 个数字告诉我</h2>
+    <ol>
+      <li>屏幕上会出现 6 个数字，念给我，或者发微信给我。</li>
+      <li>然后 <b>您什么都不用做</b>，看着屏幕就行，我来点。</li>
+      <li>我说"好了"以后，点 App 里的 <b>停止共享</b>（或顶部那条提示），就断开了。</li>
+    </ol>
+  </div>
+  <div class="fig">
+    <svg width="168" height="96" viewBox="0 0 168 96" xmlns="http://www.w3.org/2000/svg">
+      <rect x="1" y="1" width="166" height="94" rx="10" fill="#fff" stroke="#d0d5dd"/>
+      <text x="10" y="16" font-size="9.5" fill="#475467">配对码</text>
+      <rect x="10" y="22" width="148" height="46" rx="8" fill="#f9fafb" stroke="#98a2b3"/>
+      <text x="26" y="54" font-size="17" fill="#101828" font-family="Consolas,monospace" letter-spacing="2.5">7 5 9 7 0 6</text>
+      <text x="10" y="84" font-size="9.5" fill="#667085">每次共享数字不一样</text>
+    </svg>
+    <div class="cap">只把这 6 个数字给我</div>
+  </div>
+</div>
+
+<div class="page2">
+  <h3>每次帮忙，是这样走的</h3>
+  <div class="flow">
+    <div class="fnode">您打开小帮手<br><span>点"开始共享屏幕"</span></div>
+    <div class="farrow">→</div>
+    <div class="fnode">手机上出 6 个数字<br><span>您发微信给我</span></div>
+    <div class="farrow">→</div>
+    <div class="fnode">我在电脑上连上<br><span>看您的屏幕、帮您点</span></div>
+    <div class="farrow">→</div>
+    <div class="fnode">我说"好了"<br><span>您点"停止共享"</span></div>
+  </div>
+
+  <h3>开始前，一分钟自查</h3>
+  <div class="check">
+    <label>▢&nbsp; 小帮手最上面是绿色的 <b>✓ 无障碍已开启</b></label>
+    <label>▢&nbsp; 手机屏幕是亮的、已经解锁</label>
+    <label>▢&nbsp; 点过 <b>开始共享屏幕</b>，顶部有"屏幕共享进行中"</label>
+    <label>▢&nbsp; 6 个数字已经发给我，我这边显示连上了</label>
+    <label>▢&nbsp; 手机没有开"飞行模式"，连着 WiFi 或流量</label>
+  </div>
+
+  <h3>出问题了怎么办</h3>
+  <table>
+    <tr><th style="width:38%">您看到的</th><th>怎么办</th></tr>
+    <tr><td>桌面上找不到"小帮手"</td><td>在桌面往下滑，搜索"小帮手"</td></tr>
+    <tr><td>第 1 步找不到开关</td><td>设置 → 无障碍（有的叫"辅助功能"）→ 已下载的服务 → 小帮手</td></tr>
+    <tr><td>手机上显示"连接失败"</td><td>我这边没开电脑上的程序，发微信跟我说一声</td></tr>
+    <tr><td>用着用着断了</td><td>重新做一次第 3 步，会出一个新数字给我</td></tr>
+    <tr><td>我这边说画面是黑的</td><td>把手机屏幕点亮、解开锁，让我能看到画面</td></tr>
+    <tr><td>想马上停掉</td><td>点 App 里的"停止共享"或顶部提示 → 停止共享</td></tr>
+    <tr><td>点了没反应</td><td>回小帮手看第 1 步是不是绿色的 ✓；不是就重新打开开关</td></tr>
+  </table>
+
+  <h3>您不用担心的事</h3>
+  <div class="safe">
+    <div>
+      <b>只有您点了第 3 步，我才能看到屏幕。</b>您点"停止共享"、关掉手机或者我说"好了"，我立刻就看不见了。<br>
+      我看不到您的银行卡和支付密码页面（这类页面手机会自动变黑，是手机本身的保护）。<br>
+      我能做的只有：点、划、返回、回桌面、锁屏、帮您把一段文字放到剪贴板。不能转账、不能装软件、不能改密码。<br>
+      <b>用完记得点"停止共享"。</b>
+    </div>
+  </div>
+
+  <footer>
+    <span>小帮手 · 家庭远程协助 &nbsp;|&nbsp; 打印自 remote-help/docs</span>
+    <span>需要帮忙时把这 6 个数字发给我</span>
+  </footer>
+</div>
+
+</body>
+</html>

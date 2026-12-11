@@ -1,0 +1,17 @@
+# 依赖与构建产物
+node_modules/
+android/build/
+android/out/*.idsig
+*.idsig
+
+# 签名密钥：绝对不要提交（自己生成一份，见 README）
+android/keystore/
+*.jks
+*.keystore
+
+# 本机的工具链与临时文件
+.toolchain/
+shots/tmp/
+*.log
+Thumbs.db
+.DS_Store

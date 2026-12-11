@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">小帮手</string>
+    <string name="acc_desc">用于把家人在电脑或手机上的点击、滑动落到本机屏幕上。只有在你主动开启「开始共享屏幕」时才会收到指令，不读取屏幕文字内容、不上传任何数据。</string>
+</resources>
